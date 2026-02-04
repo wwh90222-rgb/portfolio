@@ -157,7 +157,7 @@ const projectsSeed = [
     },
 
     // AI CONTENTS - Horizontal (Page 0)
-    { id: 11, title: "RICOLA", client: "Personal Project", category: "AI CONTENTS", thumb: "/ricola-thumb.png", youtubeId: "qf4ykW6kGxQ", role: "End-to-End Production", contributions: [{ label: "Produce", value: 100 }], aspect: "horizontal" },
+    { id: 11, title: "LUNA", client: "Personal Project", category: "AI CONTENTS", thumb: "/luna-thumb.jpg.png", youtubeId: "23jgQNG0RMs", role: "End-to-End Production", contributions: [{ label: "Produce", value: 100 }], aspect: "horizontal" },
     { id: 12, title: "SONY", client: "Personal Project", category: "AI CONTENTS", thumb: "/sony-thumb.png", youtubeId: "YTWIs7JP6pg", role: "End-to-End Production", contributions: [{ label: "Produce", value: 100 }], aspect: "horizontal" },
     { id: 13, title: "KB 손해보험", client: "Personal Project", category: "AI CONTENTS", thumb: "/kb-thumb.png", youtubeId: "iGeU2pcPlDg", role: "End-to-End Production", contributions: [{ label: "Produce", value: 100 }], aspect: "horizontal" },
     { id: 14, title: "F1 2 TRAILER", client: "Personal Project", category: "AI CONTENTS", thumb: "/f1-thumb.jpg", youtubeId: "It_H_QBI-pA", role: "End-to-End Production", contributions: [{ label: "Produce", value: 100 }], aspect: "horizontal" },
