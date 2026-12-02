@@ -1,0 +1,134 @@
+.director-poster {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    min-height: 36rem;
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+    color: var(--ink);
+    background: var(--paper);
+    touch-action: pan-y pinch-zoom;
+}
+
+.director-poster::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background-image: url("/poster-paper.png");
+    opacity: .13;
+}
+
+.poster-sheet {
+    width: min(72vw, 96svh, 72rem);
+    position: relative;
+    transform: translateY(2.5svh);
+}
+
+.poster-caption {
+    display: flex;
+    align-items: center;
+    gap: clamp(.35rem, .8vw, .75rem);
+    color: var(--ink);
+    font-size: clamp(.79rem, 1.2vw, 1.15rem);
+    line-height: 1.2;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.poster-byline {
+    position: absolute;
+    inset-inline: 0;
+    top: 5.6%;
+    transform: translateY(-50%);
+}
+
+.poster-caption i {
+    flex: 1;
+    position: relative;
+    height: 1px;
+    background: var(--rule);
+}
+
+.poster-caption i::before, .poster-caption i::after {
+    content: "";
+    position: absolute;
+    top: -1.5px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+.poster-caption i::after { right: 0; }
+
+.poster-art {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 830 / 510;
+}
+.director-cutout {
+    display: block;
+    height: auto;
+    mask-image: url("./assets/director-suit-mask.svg");
+    mask-size: 100% 100%;
+    mask-repeat: no-repeat;
+}
+.poster-title {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+.poster-title > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.poster-foot {
+    position: absolute;
+    right: clamp(1.25rem, 5.2vw, 6rem);
+    bottom: max(1.8rem, env(safe-area-inset-bottom));
+    left: clamp(1.25rem, 5.2vw, 6rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.poster-control {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    height: 44px;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    color: white;
+    background: var(--accent);
+}
+.poster-control:hover, .poster-control:focus-visible { background: #ac2909; border-color: #ac2909; }
+.poster-control:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.poster-works {
+    gap: .45rem;
+    padding: 0 1.15rem;
+    height: 44px;
+    border-radius: .32rem;
+    font-size: .875rem;
+    font-weight: 500;
+    transform: rotate(-3deg);
+}
+.poster-works span { font-size: 1.3em; line-height: 1; }
+
+@media (orientation: portrait) {
+    .director-poster { min-height: 32rem; }
+    .poster-sheet { width: min(92%, 91svh); transform: none; }
+    .poster-caption { font-size: clamp(.67rem, 2.85vw, 1rem); }
+    .poster-foot { bottom: max(1.35rem, env(safe-area-inset-bottom)); }
+}
+
+@media (orientation: portrait) and (max-width: 430px) {
+    .poster-byline { top: -3%; font-size: clamp(.58rem, 2.6vw, .76rem); }
+}
+
+@media (orientation: landscape) and (max-height: 600px) {
+    .director-poster { min-height: 24rem; }
+    .poster-sheet { width: min(69vw, 90svh); }
+    .poster-foot { bottom: 1rem; }
+}

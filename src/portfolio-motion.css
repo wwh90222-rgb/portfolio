@@ -1,0 +1,41 @@
+@keyframes folio-arrive {
+    0% { opacity: 0; transform: translateY(20px) scale(.985); }
+    64% { opacity: 1; transform: translateY(-2px) scale(1.002); }
+    100% { opacity: 1; transform: none; }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+    .portfolio-site { --spring: cubic-bezier(.22, 1.48, .35, 1); }
+    [data-reveal="waiting"]:not(:focus-within) { opacity: 0; }
+    [data-reveal="shown"] {
+        animation: folio-arrive 580ms cubic-bezier(.2,.78,.29,1) var(--delay, 0ms) backwards;
+    }
+    [data-reveal]:focus-within { opacity: 1 !important; transform: none !important; }
+    .project-sheet[open], .poster-foot {
+        animation: folio-arrive .48s cubic-bezier(.2,.78,.29,1) backwards;
+    }
+    .portfolio-site :is(a, button) {
+        transition: scale .38s var(--spring), translate .38s var(--spring),
+            background-color .16s, color .16s, border-color .16s;
+    }
+    .archive-tile img, .poster-works span, .contact-details i {
+        transition: transform .52s var(--spring);
+    }
+    .archive-credit { transition: transform .40s var(--spring); }
+    .portfolio-site :is(a, button):focus-visible { scale: 1.015; }
+    .portfolio-site .archive-tile:focus-visible { scale: 1; }
+
+    @media (hover: hover) and (pointer: fine) {
+        .portfolio-site :is(a, button):hover { translate: 0 -2px; }
+        .portfolio-site :is(.archive-tile, .contact-details a, .project-sheet__film):hover { translate: none; }
+        .archive-tile:is(:hover, :focus-visible) img { transform: scale(1.024); }
+        .poster-works:hover span { transform: translate(2px, 2px); }
+        .contact-details a:hover i { transform: translate(3px, -3px); }
+    }
+    .portfolio-site :is(a, button):active {
+        translate: 0 1px;
+        scale: .955;
+        transition-duration: 85ms;
+    }
+    .portfolio-site :is(.archive-tile, .contact-details a, .project-sheet__film):active { scale: .99; }
+}

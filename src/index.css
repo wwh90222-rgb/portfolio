@@ -2,6 +2,53 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --paper: #E0DDAE;
+  --ink: #336467;
+  --accent: #D7340B;
+  --muted: #40645E;
+  --rule: color-mix(in srgb, var(--ink) 40%, var(--paper));
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('/fonts/paperlogy/Paperlogy-4Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('/fonts/paperlogy/Paperlogy-5Medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('/fonts/paperlogy/Paperlogy-7Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@layer base {
+  html {
+    font-family: 'Paperlogy', system-ui, sans-serif;
+    font-weight: 400;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+  }
+
+  body, h1, h2, h3, h4, h5, h6, p, a, button, span {
+    letter-spacing: -0.05em;
+  }
+}
+
 @layer utilities {
   .scrollbar-hide {
     -ms-overflow-style: none;
@@ -15,10 +62,8 @@
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #07090D;
+  color: var(--ink);
+  background-color: var(--paper);
 }
