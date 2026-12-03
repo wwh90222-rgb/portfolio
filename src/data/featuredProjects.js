@@ -3,30 +3,6 @@ const posterBase = "/media/posters";
 
 const projects = [
     {
-        slug: "posco-horuru",
-        title: "나를 지키는 스틸버디 호루루",
-        client: "POSCO",
-        category: "AI CONTENTS",
-        priority: true,
-        films: [{ title: "본편", file: "horuru.mp4", poster: "horuru.webp", duration: "3:51" }],
-    },
-    {
-        slug: "samsung-directors-cut",
-        title: "디렉터스컷 EP.02",
-        client: "삼성물산",
-        category: "AI CONTENTS",
-        priority: true,
-        films: [{ title: "본편", file: "directors-cut.mp4", poster: "directors-cut.webp", duration: "2:39" }],
-    },
-    {
-        slug: "lg-do-good-trip",
-        title: "Do Good Trip",
-        client: "LG Global",
-        category: "AI CONTENTS",
-        priority: true,
-        films: [{ title: "본편", file: "do-good-trip.mp4", poster: "do-good-trip.webp", duration: "1:07", vertical: true }],
-    },
-    {
         slug: "posco-rare-gas",
         title: "희귀가스 MV",
         client: "POSCO",
@@ -39,6 +15,30 @@ const projects = [
             { title: "쇼츠 1", file: "rare-gas-short-1.mp4", poster: "rare-gas-square.webp", duration: "0:27", vertical: true },
             { title: "쇼츠 2", file: "rare-gas-short-2.mp4", poster: "rare-gas-square.webp", duration: "0:41", vertical: true },
         ],
+    },
+    {
+        slug: "samsung-directors-cut",
+        title: "디렉터스컷 EP.02",
+        client: "삼성물산",
+        category: "AI CONTENTS",
+        priority: true,
+        films: [{ title: "본편", file: "directors-cut.mp4", poster: "directors-cut.webp", duration: "2:39" }],
+    },
+    {
+        slug: "posco-horuru",
+        title: "나를 지키는 스틸버디 호루루",
+        client: "POSCO",
+        category: "AI CONTENTS",
+        priority: true,
+        films: [{ title: "본편", file: "horuru.mp4", poster: "horuru.webp", duration: "3:51" }],
+    },
+    {
+        slug: "lg-do-good-trip",
+        title: "Do Good Trip",
+        client: "LG Global",
+        category: "AI CONTENTS",
+        priority: true,
+        films: [{ title: "본편", file: "do-good-trip.mp4", poster: "do-good-trip.webp", duration: "1:07", vertical: true }],
     },
     {
         slug: "posco-steel-evolution",

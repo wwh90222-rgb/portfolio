@@ -10,9 +10,9 @@ import "./portfolio-motion.css";
 // --- Data ---
 const CATEGORIES = [
     "AI CONTENTS",
+    "TV CF",
     "YOUTUBE CONTENTS",
     "DIGITAL COMMERCIAL",
-    "TV CF",
     "SHORT-FORM",
     "MUSIC & SHOW"
 ];
