@@ -1,4 +1,4 @@
-import { DirectorCutout } from "./DirectorCutout";
+import directorId from "./assets/director-id.webp";
 import { SectionTitle } from "./SectionTitle";
 import { useScrollReveal } from "./useScrollReveal";
 
@@ -19,7 +19,8 @@ export function AboutSection() {
                 <div className="profile-spread">
                     <figure className="profile-figure" data-reveal="">
                         <div className="profile-print">
-                            <DirectorCutout className="profile-portrait" loading="lazy" />
+                            <img className="profile-portrait" src={directorId} width="1086" height="1448"
+                                alt="안경을 쓴 우욱환 캐릭터의 정면 증명사진" loading="lazy" decoding="async" />
                         </div>
                         <figcaption><strong>우욱환</strong><span>AI 비주얼 디렉터</span></figcaption>
                     </figure>
