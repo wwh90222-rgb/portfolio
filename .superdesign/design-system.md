@@ -4,7 +4,7 @@ Use the home poster as the visual reference for the portfolio. Visitors browse s
 
 ## Type and colour
 
-Use outlined PTF Distort Medium for the cover and the large Works, About and Start a Conversation. headings. Use Paperlogy Bold for project titles, Medium for controls, and Regular for body copy. Use the existing −0.05em tracking. Set long Korean copy flush left with word-aware wrapping.
+Use outlined PTF Distort Medium for the cover, Works, About, Tools & Workflow and Start a Conversation. Use Paperlogy Bold for project titles and workflow categories, Medium for controls, and Regular for body copy. Use the existing −0.05em tracking. Set long Korean copy flush left with word-aware wrapping.
 
 Use Vanilla (#E0DDAE) for page surfaces, Caribbean (#336467) for type and Sinopia orange (#D7340B) for accents, selected controls and focus outlines. Use the paper texture sparingly. Carry the cover’s thin horizontal rules and orange endpoint dots into section dividers. Full-colour film stills and the dark screening surface retain their natural contrast.
 

@@ -1,8 +1,8 @@
 import lettering from "./data/sectionLettering.json";
 
-export function SectionTitle({ lines, ...props }) {
+export function SectionTitle({ as: Heading = "h2", lines, ...props }) {
     return (
-        <h2 {...props} lang="en">
+        <Heading {...props} lang="en">
             <span className="sr-only">{lines.join(" ")}</span>
             {lines.map(line => {
                 const { path, width, viewBox } = lettering[line];
@@ -13,6 +13,6 @@ export function SectionTitle({ lines, ...props }) {
                     </svg>
                 );
             })}
-        </h2>
+        </Heading>
     );
 }

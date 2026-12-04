@@ -25,10 +25,10 @@ export function AboutSection() {
                         <figcaption><strong>우욱환</strong><span>AI 비주얼 디렉터</span></figcaption>
                     </figure>
                     <div className="profile-content">
-                        <h3 data-reveal="">Philosophy</h3>
+                        <h3 className="profile-eyebrow" data-reveal="">Philosophy</h3>
                         <p className="profile-lead" lang="ko" data-reveal="">영상 제작의 전 과정을 이해하고, 기획·연출·편집·후반 작업을 하나의 흐름으로 통합해 디렉팅합니다.</p>
                         <p className="profile-copy" lang="ko" data-reveal="">드로잉 기반 스토리보드와 AI 기반 제작 워크플로우를 활용해 아이디어를 빠르고 명확하게 비주얼로 구현합니다. 클라이언트와의 원활한 커뮤니케이션을 통해 프로젝트의 방향성과 완성도를 끝까지 책임지며, 메시지가 선명한 결과물을 만들어냅니다.</p>
-                        <h3 className="profile-tools-heading" data-reveal="">Tools &amp; Workflow</h3>
+                        <SectionTitle as="h3" className="profile-tools-heading" data-reveal="" lines={["Tools & Workflow"]} />
                         <dl className="profile-tools" data-reveal="">
                             {tools.map(([area, applications]) => (
                                 <div key={area}><dt>{area}</dt><dd>{applications}</dd></div>
