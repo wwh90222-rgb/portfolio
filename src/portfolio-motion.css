@@ -4,14 +4,79 @@
     100% { opacity: 1; transform: none; }
 }
 
+@keyframes cover-letter-pop {
+    0%   { opacity: 0; transform: translateY(12%) rotate(var(--tilt)) scale(.72, .43); }
+    22%  { opacity: 1; }
+    49%  { transform: translateY(-3%) scale(.98, 1.075); }
+    72%  { transform: translateY(1%) scale(1.025, .969); }
+    87%  { transform: translateY(-.3%) scale(.997, 1.009); }
+    100% { opacity: 1; transform: none; }
+}
+
+@keyframes cover-land {
+    0%   { opacity: 0; transform: translate(5%, -8%) rotate(4deg) scale(.87); }
+    23%  { opacity: 1; }
+    43%  { transform: translate(0, 1%) rotate(-1.6deg) scale(1.022, .976); }
+    67%  { transform: translate(.3%, -1%) rotate(.8deg) scale(.993, 1.012); }
+    85%  { transform: rotate(-.22deg); }
+    100% { opacity: 1; transform: none; }
+}
+
+@keyframes cover-ink-tap {
+    0%   { opacity: 0; transform: scale(.35); }
+    22%  { opacity: 1; }
+    70%  { opacity: .9; }
+    100% { opacity: 0; transform: scale(1.35); }
+}
+
+@keyframes cover-control-pop {
+    0%   { opacity: 0; transform: translateY(var(--entry-y)) scale(.72); }
+    48%  { opacity: 1; transform: translateY(0) scale(1.065); }
+    74%  { transform: scale(.977); }
+    100% { opacity: 1; transform: none; }
+}
+
+@keyframes cover-draw-rule {
+    from { transform: scaleX(0); }
+    to   { transform: none; }
+}
+
 @media screen and (prefers-reduced-motion: no-preference) {
     .portfolio-site { --spring: cubic-bezier(.22, 1.48, .35, 1); }
+    [data-cover-intro] .cover-glyph {
+        transform-box: fill-box;
+        transform-origin: 50% 95%;
+        animation: cover-letter-pop 520ms cubic-bezier(.21,.74,.27,1) var(--beat) backwards;
+    }
+    [data-cover-intro="loading"] .cover-character { opacity: 0; }
+    [data-cover-intro="ready"] .cover-character {
+        transform-box: fill-box;
+        transform-origin: 4% 28%;
+        animation: cover-land 720ms cubic-bezier(.27,.64,.32,1) var(--portrait-delay) backwards;
+    }
+    [data-cover-intro="ready"] .cover-impact {
+        transform-origin: 0 0;
+        animation: cover-ink-tap 230ms ease-out calc(var(--portrait-delay) + 285ms) backwards;
+    }
+    [data-cover-intro] .folio-nav nav,
+    [data-cover-intro] .poster-foot {
+        animation: cover-control-pop 470ms cubic-bezier(.2,.72,.28,1) var(--beat) backwards;
+    }
+    [data-cover-intro] .folio-nav nav { --beat: 45ms; --entry-y: -12px; }
+    [data-cover-intro] .poster-foot { --beat: 450ms; --entry-y: 12px; }
+    [data-cover-intro] .poster-caption span {
+        animation: folio-arrive 410ms ease-out 240ms backwards;
+    }
+    [data-cover-intro] .poster-caption i {
+        animation: cover-draw-rule 450ms cubic-bezier(.22,.8,.3,1) 190ms backwards;
+    }
+
     [data-reveal="waiting"]:not(:focus-within) { opacity: 0; }
     [data-reveal="shown"] {
         animation: folio-arrive 580ms cubic-bezier(.2,.78,.29,1) var(--delay, 0ms) backwards;
     }
     [data-reveal]:focus-within { opacity: 1 !important; transform: none !important; }
-    .project-sheet[open], .poster-foot {
+    .project-sheet[open] {
         animation: folio-arrive .48s cubic-bezier(.2,.78,.29,1) backwards;
     }
     .portfolio-site :is(a, button) {

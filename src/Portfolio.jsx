@@ -3,6 +3,7 @@ import { DirectorPoster } from "./FeaturedWork";
 import { WorkArchive } from "./WorkArchive";
 import { ProjectModal } from "./ProjectModal";
 import { AboutSection, ContactSection } from "./PortfolioProfile";
+import { useCoverEntrance } from "./useCoverEntrance";
 import { featuredLink, featuredProjects } from "./data/featuredProjects";
 import "./portfolio-layout.css";
 import "./portfolio-motion.css";
@@ -401,6 +402,7 @@ function projectFromHash() {
 }
 
 export default function Portfolio() {
+    const siteRef = useCoverEntrance();
     const [activeTab, setActiveTab] = useState(CATEGORIES[0]);
     const [coverVisible, setCoverVisible] = useState(true);
     const [activeProject, setActiveProject] = useState(projectFromHash);
@@ -487,7 +489,7 @@ export default function Portfolio() {
     }
 
     return (
-        <div className="portfolio-site" id="top">
+        <div ref={siteRef} className="portfolio-site" id="top">
             <header className="folio-nav" data-paper-cover={coverVisible}>
                 <div className="folio-nav-inner">
                     {!coverVisible && <a className="folio-home" href="#top" onClick={event => handleScroll(event, "#top")}>Wookhwan Woo</a>}
