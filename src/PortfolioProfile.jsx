@@ -50,7 +50,7 @@ export function ContactSection({ onNavigate }) {
                     <p>Contact</p>
                     <a href="#top" onClick={event => onNavigate(event, "#top")}>맨 위로 <span aria-hidden="true">↑</span></a>
                 </div>
-                <SectionTitle id="contact-heading" data-reveal="" lines={["Start a", "Conversation."]} />
+                <SectionTitle id="contact-heading" data-reveal="" lines={["Start a Conversation."]} />
                 <address className="contact-details" data-reveal="">
                     <a href="mailto:wwh9022@gmail.com">
                         <span>Email</span><strong>wwh9022@gmail.com</strong><i aria-hidden="true">↗</i>
