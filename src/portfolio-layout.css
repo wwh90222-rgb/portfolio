@@ -83,7 +83,7 @@
 }
 .profile-print {
     aspect-ratio: 1;
-    background: var(--paper);
+    background: #C6C298;
 }
 .profile-portrait {
     display: block;
