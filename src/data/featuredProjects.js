@@ -47,6 +47,16 @@ const projects = [
         films: [{ title: "본편", file: "do-good-trip.mp4", poster: "do-good-trip.webp", duration: "1:07", vertical: true, youtubeId: "8pfD9ugBpNU" }],
     },
     {
+        slug: "lg-aidc",
+        title: "AIDC",
+        client: "LG Global",
+        category: "AI CONTENTS",
+        priority: true,
+        format: "세로 숏폼",
+        introduction: ["AI에게 달걀 삶는 법을 물으면, 그 답을 만드는 서버의 열은 누가 식힐까요? 주방에서 AI 데이터센터로 장면을 옮겨, LG전자의 데이터센터 냉각 담당자에게 답을 듣습니다. 빨강과 파랑의 종이 콜라주로 열이 빠져나가는 과정을 보여주는 숏폼입니다."],
+        films: [{ title: "본편", file: "lg-aidc.mp4", poster: "lg-aidc.webp", duration: "0:36", vertical: true, youtubeId: "ddn24Aspsac" }],
+    },
+    {
         slug: "posco-steel-evolution",
         title: "강철의 진화 EP.02",
         client: "POSCO",
@@ -54,15 +64,6 @@ const projects = [
         priority: true,
         introduction: ["쓰임을 다한 철은 어디로 갈까요? 고철에 새 형태를 주는 작가의 작업실에서 포스코 광양 전기로까지, 버려진 철이 다시 쓰이는 두 현장을 잇습니다. 철스크랩이 새 쇳물이 되는 과정을 통해 자원 순환과 철강 산업의 탄소 감축 과제를 들여다보는 다큐멘터리입니다."],
         films: [{ title: "본편", file: "steel-evolution.mp4", poster: "steel-evolution.webp", duration: "8:23", youtubeId: "DLmoImHhGzQ" }],
-    },
-    {
-        slug: "samsung-construction-scene",
-        title: "건설의 씬",
-        client: "삼성물산",
-        category: "YOUTUBE CONTENTS",
-        priority: true,
-        introduction: ["‘미션 임파서블 4’처럼 부르즈 할리파 외벽을 오를 수 있을까요? 김경식과 삼성물산의 초고층 시공 전문가들이 부르즈 할리파와 타이베이 101의 등반 장면을 보며, 스크린 너머 실제 건물의 구조와 공사 현장의 경험을 들려줍니다."],
-        films: [{ title: "본편", file: "construction-scene.mp4", poster: "construction-scene.webp", duration: "12:50", youtubeId: "AQUgUIjTNKY" }],
     },
     {
         slug: "sk-hynix-chip-by-chip",
@@ -75,6 +76,15 @@ const projects = [
         films: [
             { title: "에피소드 1", file: "chip-by-chip.mp4", poster: "chip-by-chip.webp", duration: "9:33", youtubeId: "rRiVmy6g8Xo" },
         ],
+    },
+    {
+        slug: "samsung-construction-scene",
+        title: "건설의 씬",
+        client: "삼성물산",
+        category: "YOUTUBE CONTENTS",
+        priority: true,
+        introduction: ["‘미션 임파서블 4’처럼 부르즈 할리파 외벽을 오를 수 있을까요? 김경식과 삼성물산의 초고층 시공 전문가들이 부르즈 할리파와 타이베이 101의 등반 장면을 보며, 스크린 너머 실제 건물의 구조와 공사 현장의 경험을 들려줍니다."],
+        films: [{ title: "본편", file: "construction-scene.mp4", poster: "construction-scene.webp", duration: "12:50", youtubeId: "AQUgUIjTNKY" }],
     },
     {
         slug: "posco-steel-buddy-wrap",
@@ -98,28 +108,13 @@ const projects = [
     },
     {
         slug: "hyundai-mobis-awesome-tech",
-        title: "Awesome Tech",
+        title: "Awesome Tech EP.04",
         client: "Hyundai Mobis",
         category: "SHORT-FORM",
-        format: "세로 숏폼 시리즈",
-        introduction: ["현대모비스의 모빌리티 기술을 만화처럼 펼쳐 보이는 숏폼 시리즈입니다. 매회 한 가지 상황에서 출발해 기술이 필요한 순간과 작동 방식을 함께 보여줍니다."],
+        format: "세로 숏폼",
+        introduction: ["자동차가 집 주차장으로 가는 길을 기억한다면 어떨까요? 현대모비스 ‘Awesome Tech’ 4화는 메모리 주차 보조 시스템이 주변 환경과 이동 경로를 익혀 주차를 돕는 과정을 만화처럼 풀어낸 숏폼입니다."],
         films: [
-            {
-                title: "에피소드 4", file: "awesome-tech-4.mp4", poster: "awesome-tech-4.webp", duration: "0:51", vertical: true,
-                youtubeId: "AciVJLgojU0", introduction: "4화에서는 자동차가 늘 다니던 주차 경로를 익힙니다. 메모리 주차 보조 시스템이 주변 환경과 이동 경로를 기억해 주차를 돕는 과정을 그렸습니다.",
-            },
-            {
-                title: "에피소드 3", file: "awesome-tech-3.mp4", poster: "awesome-tech-3.webp", duration: "0:58", vertical: true,
-                youtubeId: "gT77nHBjRHM", introduction: "3화의 무대는 울퉁불퉁한 도로입니다. 에어 서스펜션이 압축 공기로 노면의 충격을 흡수해 차체의 흔들림을 줄이는 원리를 소개합니다.",
-            },
-            {
-                title: "에피소드 2", file: "awesome-tech-2.mp4", poster: "awesome-tech-2.webp", duration: "1:06", vertical: true,
-                youtubeId: "8WpMpndVnCs", introduction: "2화에서는 운전자와 동승자가 같은 앞유리에서 서로 다른 화면을 봅니다. 좌석에 따라 길 안내와 엔터테인먼트 영상을 나눠 보여주는 홀로그래픽 디스플레이 이야기입니다.",
-            },
-            {
-                title: "에피소드 1", file: "awesome-tech-1.mp4", poster: "awesome-tech-1.webp", duration: "1:02", vertical: true,
-                youtubeId: "pzrJex3Yeh0", introduction: "1화의 주인공은 장애물을 만난 소방 로봇입니다. 여섯 바퀴를 각각 제어하는 인휠 모터가 좁고 험한 곳에서 어떻게 길을 찾는지 보여줍니다.",
-            },
+            { title: "메모리 주차 보조", file: "awesome-tech-4.mp4", poster: "awesome-tech-4.webp", duration: "0:51", vertical: true, youtubeId: "AciVJLgojU0" },
         ],
     },
 ];
