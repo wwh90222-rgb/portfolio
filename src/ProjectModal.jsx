@@ -14,6 +14,9 @@ export function ProjectModal({ project, onClose }) {
     const [filmIndex, setFilmIndex] = useState(0);
     const films = project.films ?? [];
     const film = films[filmIndex];
+    const reference = film?.youtubeId
+        ? { label: "유튜브 원본 보기", url: `https://www.youtube.com/watch?v=${film.youtubeId}` }
+        : project.reference;
     const vertical = film ? Boolean(film.vertical) : project.aspect === "vertical";
 
     useLayoutEffect(() => {
@@ -65,10 +68,10 @@ export function ProjectModal({ project, onClose }) {
                         <div className="project-sheet__intro">
                             {project.introduction.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
                             {film?.introduction && <p>{film.introduction}</p>}
-                            {film?.youtubeId && (
-                                <a className="project-sheet__source" href={`https://www.youtube.com/watch?v=${film.youtubeId}`}
+                            {reference && (
+                                <a className="project-sheet__source" href={reference.url}
                                     target="_blank" rel="noopener noreferrer">
-                                    유튜브 원본 보기 <span aria-hidden="true">↗</span>
+                                    {reference.label} <span aria-hidden="true">↗</span>
                                 </a>
                             )}
                         </div>
