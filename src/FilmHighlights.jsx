@@ -3,11 +3,6 @@ import edits from "./data/highlights.json";
 
 const motionPreference = "(prefers-reduced-motion: reduce)";
 
-function timecode(seconds) {
-    return [Math.floor(seconds / 60), Math.floor(seconds % 60)]
-        .map(value => String(value).padStart(2, "0")).join(":");
-}
-
 export function FilmHighlights({ asset, title }) {
     const edit = edits[asset];
     const [playing, setPlaying] = useState(() => !window.matchMedia(motionPreference).matches);
@@ -33,12 +28,9 @@ export function FilmHighlights({ asset, title }) {
             </header>
             <div className="film-highlights__strip">
                 {starts.map((seconds, index) => (
-                    <figure key={seconds}>
-                        <img src={`/media/highlights/${asset}/${index + 1}.${playing ? "gif" : "webp"}`}
-                            width={width} height={height} loading="lazy" decoding="async"
-                            alt={title + " " + timecode(seconds) + " 장면"} />
-                        <figcaption>{timecode(seconds)}</figcaption>
-                    </figure>
+                    <img key={seconds} src={`/media/highlights/${asset}/${index + 1}.${playing ? "gif" : "webp"}`}
+                        width={width} height={height} loading="lazy" decoding="async"
+                        alt={`${title} 하이라이트 ${index + 1}`} />
                 ))}
             </div>
         </section>
