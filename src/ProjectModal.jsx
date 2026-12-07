@@ -61,7 +61,11 @@ export function ProjectModal({ project, onClose }) {
                 <div className="project-sheet__info">
                     <h2 id={titleId}>{project.title}</h2>
                     <p className="project-sheet__client">{project.client}</p>
-                    {project.tagline && <p className="project-sheet__tagline">{project.tagline}</p>}
+                    {project.introduction?.length > 0 && (
+                        <div className="project-sheet__intro">
+                            {project.introduction.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+                        </div>
+                    )}
 
                     {films.length > 1 && (
                         <div className="project-sheet__film-list" role="group" aria-label="영상 선택">

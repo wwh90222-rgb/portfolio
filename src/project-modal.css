@@ -109,12 +109,14 @@
     overflow-wrap: anywhere;
 }
 .project-sheet__client { color: var(--muted); font-size: .9rem; margin: .85rem 0 0; }
-.project-sheet__tagline, .project-sheet__credit {
+.project-sheet__intro, .project-sheet__credit {
     margin-top: 1.8rem;
     padding-top: 1rem;
     border-top: 1px solid var(--rule);
 }
-.project-sheet__tagline, .project-sheet__credit p { font-size: .94rem; line-height: 1.65; word-break: keep-all; }
+.project-sheet__intro, .project-sheet__credit p { font-size: .94rem; line-height: 1.65; word-break: keep-all; }
+.project-sheet__intro p { margin: 0; }
+.project-sheet__intro p + p { margin-top: .75em; }
 .project-sheet__info h3 {
     margin: 0 0 .65rem;
     color: var(--ink);

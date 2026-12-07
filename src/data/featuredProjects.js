@@ -9,7 +9,10 @@ const projects = [
         category: "AI CONTENTS",
         priority: true,
         format: "뮤직비디오 · 쇼츠",
-        tagline: "제논, 네온, 크립톤이 밴드를 결성하다.",
+        introduction: [
+            "제철소의 공기분리장치(ASU, Air Separation Unit)에서 태어난 제논, 네온, 크립톤. POSCO AIR SOLUTION에서 만난 셋은 고순도 희귀가스로 거듭나 밴드를 결성합니다.",
+            "반도체부터 우주항공까지, 첨단산업 곳곳이 이들의 무대입니다. 뮤직비디오는 세 멤버의 모험을 따라가며 해외 의존도가 높은 희귀가스의 국내 공급망을 다져 가는 포스코의 이야기를 들려줍니다.",
+        ],
         films: [
             { title: "뮤직비디오", file: "rare-gas.mp4", poster: "rare-gas.webp", duration: "2:55" },
             { title: "쇼츠 1", file: "rare-gas-short-1.mp4", poster: "rare-gas-square.webp", duration: "0:27", vertical: true },
@@ -63,7 +66,7 @@ const projects = [
         category: "YOUTUBE CONTENTS",
         priority: true,
         format: "브랜드 다큐멘터리",
-        tagline: "반도체가 우리가 음악을 듣는 방식을 어떻게 바꿨을까.",
+        introduction: ["반도체가 우리가 음악을 듣는 방식을 어떻게 바꿨을까."],
         films: [
             { title: "에피소드 1", file: "chip-by-chip.mp4", poster: "chip-by-chip.webp", duration: "9:33" },
         ],
