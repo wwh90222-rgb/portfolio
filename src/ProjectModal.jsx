@@ -64,6 +64,13 @@ export function ProjectModal({ project, onClose }) {
                     {project.introduction?.length > 0 && (
                         <div className="project-sheet__intro">
                             {project.introduction.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+                            {film?.introduction && <p>{film.introduction}</p>}
+                            {film?.youtubeId && (
+                                <a className="project-sheet__source" href={`https://www.youtube.com/watch?v=${film.youtubeId}`}
+                                    target="_blank" rel="noopener noreferrer">
+                                    유튜브 원본 보기 <span aria-hidden="true">↗</span>
+                                </a>
+                            )}
                         </div>
                     )}
 
