@@ -1,4 +1,5 @@
 import { useId, useLayoutEffect, useRef, useState } from "react";
+import { FilmHighlights } from "./FilmHighlights";
 import "./project-modal.css";
 
 const defaultContributions = [
@@ -48,18 +49,22 @@ export function ProjectModal({ project, onClose }) {
             </header>
 
             <div className="project-sheet__body">
-                <div className="project-sheet__screen" data-vertical={vertical}>
-                    {film ? (
-                        <video key={film.src} src={film.src} poster={film.poster}
-                            aria-label={project.title + " " + film.title}
-                            controls playsInline preload="metadata" />
-                    ) : project.youtubeId ? (
-                        <iframe src={`https://www.youtube.com/embed/${project.youtubeId}?autoplay=1&modestbranding=1&rel=0`}
-                            title={project.title} allowFullScreen
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" />
-                    ) : (
-                        <p>Video Stream Unavailable</p>
-                    )}
+                <div className="project-sheet__media">
+                    <div className="project-sheet__screen" data-vertical={vertical}>
+                        {film ? (
+                            <video key={film.src} src={film.src} poster={film.poster}
+                                aria-label={project.title + " " + film.title}
+                                controls playsInline preload="metadata" />
+                        ) : project.youtubeId ? (
+                            <iframe src={`https://www.youtube.com/embed/${project.youtubeId}?autoplay=1&modestbranding=1&rel=0`}
+                                title={project.title} allowFullScreen
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" />
+                        ) : (
+                            <p>Video Stream Unavailable</p>
+                        )}
+                    </div>
+                    <FilmHighlights asset={film ? film.file.replace(/\.mp4$/, "") : project.youtubeId}
+                        title={films.length > 1 ? project.title + " " + film.title : project.title} />
                 </div>
                 <div className="project-sheet__info">
                     <h2 id={titleId}>{project.title}</h2>

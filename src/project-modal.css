@@ -96,6 +96,59 @@
     aspect-ratio: 9 / 16;
 }
 .project-sheet__screen p { padding: 2rem; font-size: .8125rem; }
+.project-sheet__media { min-width: 0; }
+.project-sheet__media .project-sheet__screen[data-vertical="true"] :is(video, iframe) {
+    width: min(100%, 25.875svh);
+    max-height: 46svh;
+}
+.film-highlights {
+    margin: 0 auto;
+    padding: .55rem clamp(.85rem, 2vw, 1.5rem) 1.25rem;
+    border-top: 1px solid var(--rule);
+}
+.film-highlights__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.film-highlights__bar h3 { margin: 0; font-weight: 700; font-size: .87rem; }
+.film-highlights__bar button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: end;
+    gap: .4rem;
+    min-height: 44px;
+    font-size: .74rem;
+}
+.film-highlights__bar button:hover { text-decoration: underline var(--accent); text-underline-offset: .25em; }
+.film-highlights__bar i {
+    width: 8px;
+    height: 10px;
+    border-inline: 3px solid var(--accent);
+}
+.film-highlights__bar [data-playing="false"] {
+    width: 0;
+    height: 0;
+    border: solid transparent;
+    border-width: 5px 0 5px 8px;
+    border-left-color: var(--accent);
+}
+.film-highlights__strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.4rem, 1vw, .85rem); }
+.film-highlights figure { min-width: 0; margin: 0; }
+.film-highlights img { display: block; width: 100%; height: auto; background: #14282a; }
+.film-highlights figcaption { margin-top: .35rem; color: var(--ink); font-size: .7rem; font-variant-numeric: tabular-nums; }
+.film-highlights[data-portrait="true"] { max-width: 28rem; border-top: 0; }
+@media (max-width: 32rem) {
+    .film-highlights[data-portrait="false"] .film-highlights__strip {
+        grid-auto-columns: 73%;
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+    }
+    .film-highlights figure { scroll-snap-align: start; }
+}
 .project-sheet__info {
     min-width: 0;
     padding: clamp(1.5rem, 3vw, 3.3rem);
